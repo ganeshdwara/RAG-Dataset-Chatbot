@@ -35,7 +35,11 @@ RAG_Dataset_Chatbot/
 │
 ├── data/
 │   └── college_faq.csv
-│
+├── screenshots/
+│   ├── home.png
+│   ├── successful_answer.png
+│   ├── fallback_response.png
+│   └── retrieved_sources.png
 ├── src/
 │   ├── __init__.py
 │   ├── data_loader.py
